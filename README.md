@@ -34,25 +34,27 @@ every skill, tool and memory while loading only what the job uses.
 
 [The site](https://mikedev115.github.io/Aetox-landing/) · [the repository](https://github.com/Mikedev115/Aetox-Harness) · [what's new](https://github.com/Mikedev115/Aetox-Harness/releases)
 
-**Aetox runtime — the layer under it, and my own.** A JavaScript and TypeScript runtime that sits where Node sits,
-built first for the thing that runs code fifty times an hour: a fresh V8 isolate per job, TypeScript stripped instead
-of compiled, `fs`, `net` and `env` granted by name, a memory cap that kills the one job and lets the rest finish. On
-ten ES-module fixtures it ran 372 ms against Node 22's 4,098 ms, at 33 MB peak against 62, and the harness's own
-Svelte tests run inside a real browser page on it.
+**Aetox runtime — the layer under it, and my own.** A JavaScript and TypeScript runtime built for the one job Node
+and Bun were not: code a model wrote, arriving on someone else's machine. It does not try to sit where Node sits.
+Each job gets a fresh V8 isolate; `fs`, `net` and `env` are granted by name; a memory cap kills the one job and lets
+the rest finish; a deterministic mode replays a failure exactly. TypeScript is transformed in full — enum, namespace,
+parameter properties, decorators, JSX — so the file an agent writes is the file that runs. On the 154-file floor
+corpus it ran 16.9 ms a file against Node's 55.7, at 32.9 MB peak, on the same NTFS disk. The harness's own Svelte
+tests and builds go through it.
 
 The intention is an ecosystem I own end to end — runtime, toolchain, harness — so the tools I build stand on parts I
-understand. I use it myself every day.
+understand, and a change in one is mine to make.
 
 [The repository](https://github.com/Mikedev115/aetox-runtime) · [releases](https://github.com/Mikedev115/aetox-runtime/releases)
 
 **Before that, and beside it:**
 
 - **AI-Robot-Guide** — a tour-guide robot for Nan that took a national gold medal; it runs on the web, LINE OA and
-  the robot itself, on two brains (Gemini for depth, Llama for speed) over Qdrant, MongoDB and Redis. I led the
-  system architecture and built the core system.
+the robot itself, on two brains (Gemini for depth, Llama for speed) over Qdrant, MongoDB and Redis. I led the
+system architecture and built the core system.
 - **BookMind** — took a traditional RAG pipeline and made it agentic: HyDE query rewriting, hybrid dense + BM25
-  search, adaptive reranking, live web search and sentence-level compression, rebuilt into separate API, service,
-  retrieval and agentic layers.
+search, adaptive reranking, live web search and sentence-level compression, rebuilt into separate API, service,
+retrieval and agentic layers.
 
 ## Elsewhere
 
