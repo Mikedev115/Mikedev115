@@ -39,8 +39,8 @@ and Bun were not: code a model wrote, arriving on someone else's machine. It doe
 Each job gets a fresh V8 isolate; `fs`, `net` and `env` are granted by name; a memory cap kills the one job and lets
 the rest finish; a deterministic mode replays a failure exactly. TypeScript is transformed in full — enum, namespace,
 parameter properties, decorators, JSX — so the file an agent writes is the file that runs. On the 154-file floor
-corpus it ran 16.9 ms a file against Node's 55.7, at 32.9 MB peak, on the same NTFS disk. The harness's own Svelte
-tests and builds go through it.
+corpus it ran 16.9 ms a file against Node's 55.7, at 32.9 MB peak, on the same NTFS disk. Three of the harness's own
+Svelte tests run inside it unchanged.
 
 The intention is an ecosystem I own end to end — runtime, toolchain, harness — so the tools I build stand on parts I
 understand, and a change in one is mine to make.
