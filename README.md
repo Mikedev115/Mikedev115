@@ -6,14 +6,15 @@ A solo developer. My work is harness engineering: I build the layer that turns a
 real computer, and then I use that layer for every job I have. I make the tool I need, and hand it to anyone who
 needs the same thing.
 
-<img src="assets/stack.svg?v=3" alt="Stack: many languages used, these three shipped">
+<img src="assets/stack.svg?v=4" alt="Stack: many languages used, these three shipped">
 
 ## The stack
 
 Aetox harness is Go with a Wails 2 shell and a Svelte 5 + TypeScript front end, SQLite under the app, and Python
 where a model or OCR has to run. Aetox runtime is a Rust host around V8 with a Go command line. The years before are
 in the image above — PHP and Laravel, Next.js, C++ — and Qdrant, PostgreSQL and MongoDB still come out when a job is
-shaped that way.
+shaped that way. From here on, a new front end is Svelte 5 with TypeScript and Tailwind — the panels that ship today
+stay hand-written CSS, and I do not go back to rewrite what already works.
 
 ## How I work
 
@@ -60,6 +61,8 @@ retrieval and agentic layers.
 
 - [dev.to/mikedev115](https://dev.to/mikedev115) — notes from building the harness
 - [aetox-skills](https://github.com/aetox-skills) — skills you can install and read
+- [Aetox Harness Community Thailand](https://www.facebook.com/groups/1752800796036418/) — the Thai user group, where
+releases and problems get posted
 
 ## Talking to me
 

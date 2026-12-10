@@ -59,35 +59,38 @@
 <rect x="162" y="250" width="84" height="27" rx="13.5" fill="#0E1827" stroke="#24344C"/>
 <circle cx="175" cy="264" r="3" fill="#DF2F1F"/>
 <text x="184" y="268" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#C9D7EA">Wails 2</text>
+<rect x="255" y="250" width="90" height="27" rx="13.5" fill="#0E1827" stroke="#24344C"/>
+<circle cx="268" cy="264" r="3" fill="#38BDF8"/>
+<text x="277" y="268" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#C9D7EA">Tailwind</text>
 <rect x="62" y="285" width="104" height="27" rx="13.5" fill="#0E1827" stroke="#24344C"/>
 <circle cx="75" cy="298" r="3" fill="#3178C6"/>
 <text x="84" y="303" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#C9D7EA">TypeScript</text>
 <rect x="175" y="285" width="64" height="27" rx="13.5" fill="#0E1827" stroke="#24344C"/>
 <circle cx="188" cy="298" r="3" fill="#646CFF"/>
 <text x="197" y="303" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#C9D7EA">Vite</text>
-  <line x1="335" y1="222" x2="335" y2="298" stroke="#1A2740"/>
-  <text x="356.6666666666667" y="234" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="10" font-weight="600" letter-spacing="2.6" fill="#35D0A5" text-anchor="start">BACKEND</text>
-<rect x="357" y="250" width="50" height="27" rx="13.5" fill="#0E1827" stroke="#24344C"/>
-<circle cx="370" cy="264" r="3" fill="#00ADD8"/>
-<text x="379" y="268" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#C9D7EA">Go</text>
-<rect x="416" y="250" width="77" height="27" rx="13.5" fill="#0E1827" stroke="#24344C"/>
-<circle cx="429" cy="264" r="3" fill="#4B8BBE"/>
-<text x="438" y="268" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#C9D7EA">Python</text>
-<rect x="357" y="285" width="64" height="27" rx="13.5" fill="#0E1827" stroke="#24344C"/>
-<circle cx="370" cy="298" r="3" fill="#D08C60"/>
-<text x="379" y="303" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#C9D7EA">Rust</text>
-  <line x1="629" y1="222" x2="629" y2="298" stroke="#1A2740"/>
-  <text x="651.3333333333334" y="234" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="10" font-weight="600" letter-spacing="2.6" fill="#A78BFA" text-anchor="start">DATABASE</text>
-<rect x="651" y="250" width="104" height="27" rx="13.5" fill="#0E1827" stroke="#24344C"/>
-<circle cx="664" cy="264" r="3" fill="#5B8DEF"/>
-<text x="673" y="268" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#C9D7EA">PostgreSQL</text>
-<rect x="765" y="250" width="77" height="27" rx="13.5" fill="#0E1827" stroke="#24344C"/>
-<circle cx="778" cy="264" r="3" fill="#DC382D"/>
-<text x="787" y="268" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#C9D7EA">Qdrant</text>
-<rect x="651" y="285" width="77" height="27" rx="13.5" fill="#0E1827" stroke="#24344C"/>
-<circle cx="664" cy="298" r="3" fill="#6FA8C7"/>
-<text x="673" y="303" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#C9D7EA">SQLite</text>
-<rect x="738" y="285" width="84" height="27" rx="13.5" fill="#0E1827" stroke="#24344C"/>
-<circle cx="751" cy="298" r="3" fill="#47A248"/>
-<text x="760" y="303" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#C9D7EA">MongoDB</text>
+  <line x1="372" y1="222" x2="372" y2="298" stroke="#1A2740"/>
+  <text x="393.6666666666667" y="234" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="10" font-weight="600" letter-spacing="2.6" fill="#35D0A5" text-anchor="start">BACKEND</text>
+<rect x="394" y="250" width="50" height="27" rx="13.5" fill="#0E1827" stroke="#24344C"/>
+<circle cx="407" cy="264" r="3" fill="#00ADD8"/>
+<text x="416" y="268" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#C9D7EA">Go</text>
+<rect x="453" y="250" width="77" height="27" rx="13.5" fill="#0E1827" stroke="#24344C"/>
+<circle cx="466" cy="264" r="3" fill="#4B8BBE"/>
+<text x="475" y="268" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#C9D7EA">Python</text>
+<rect x="394" y="285" width="64" height="27" rx="13.5" fill="#0E1827" stroke="#24344C"/>
+<circle cx="407" cy="298" r="3" fill="#D08C60"/>
+<text x="416" y="303" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#C9D7EA">Rust</text>
+  <line x1="666" y1="222" x2="666" y2="298" stroke="#1A2740"/>
+  <text x="688.3333333333334" y="234" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="10" font-weight="600" letter-spacing="2.6" fill="#A78BFA" text-anchor="start">DATABASE</text>
+<rect x="688" y="250" width="104" height="27" rx="13.5" fill="#0E1827" stroke="#24344C"/>
+<circle cx="701" cy="264" r="3" fill="#5B8DEF"/>
+<text x="710" y="268" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#C9D7EA">PostgreSQL</text>
+<rect x="802" y="250" width="77" height="27" rx="13.5" fill="#0E1827" stroke="#24344C"/>
+<circle cx="815" cy="264" r="3" fill="#DC382D"/>
+<text x="824" y="268" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#C9D7EA">Qdrant</text>
+<rect x="688" y="285" width="77" height="27" rx="13.5" fill="#0E1827" stroke="#24344C"/>
+<circle cx="701" cy="298" r="3" fill="#6FA8C7"/>
+<text x="710" y="303" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#C9D7EA">SQLite</text>
+<rect x="775" y="285" width="84" height="27" rx="13.5" fill="#0E1827" stroke="#24344C"/>
+<circle cx="788" cy="298" r="3" fill="#47A248"/>
+<text x="797" y="303" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#C9D7EA">MongoDB</text>
 </svg>
