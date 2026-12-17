@@ -57,6 +57,23 @@ system architecture and built the core system.
 search, adaptive reranking, live web search and sentence-level compression, rebuilt into separate API, service,
 retrieval and agentic layers.
 
+## Backend & Enterprise Systems
+
+**ALM X IMPACT — tennis venue platform.** A booking, membership and payment system for a tennis club: FastAPI and
+async SQLAlchemy over PostgreSQL, three schemas (`public` legacy, `app`, `billing`), 69 SQL migrations and 40+
+tables, with a `business_unit_id` boundary on the core tables. Access is role-gated — admin, manager, staff, court
+admin, coach — down to page and action level. Money runs on a wallet ledger with holds and an audit log; admin money
+actions require an `idempotency_key`, and a replay returns the original result or `IDEMPOTENCY_CONFLICT`. Queue
+workers claim jobs with `FOR UPDATE SKIP LOCKED` and a lease, so replicas do not double-process. Payment settles
+through 2C2P (checkout, webhook, inquiry), messages leave through a LINE OA outbox, and the service exposes
+`/healthz` and `/readyz`.
+
+**หลังบ้าน (backoffice).** A local-first business back office for small Thai businesses: a two-book ledger
+(business and personal), eight Thai commercial document types, reports and reminders, on one local database file.
+Money is integer satang end to end; every change to master data lands in an audit log with soft delete; one
+business-rule layer serves the CLI, the local HTTP API and the scheduler; every command answers `--json`, so an AI
+assistant works on the same data as the person.
+
 ## Elsewhere
 
 - [dev.to/mikedev115](https://dev.to/mikedev115) — notes from building the harness
