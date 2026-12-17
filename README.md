@@ -74,6 +74,15 @@ Money is integer satang end to end; every change to master data lands in an audi
 business-rule layer serves the CLI, the local HTTP API and the scheduler; every command answers `--json`, so an AI
 assistant works on the same data as the person.
 
+## Security
+
+Security is built into the harness rather than sold beside it. Aetox runtime gives every job its own V8
+isolate, grants `fs`, `net` and `env` by name, and caps memory per job. Two public skills cover the code
+side: [aetox-security](https://github.com/aetox-skills/aetox-security) writes against OWASP Top 10:2025
+and CWE Top 25 per unit, and [aetox-security-audit](https://github.com/aetox-skills/aetox-security-audit)
+builds a threat model, hunts in read-only, and puts every finding through a fresh verifier that tries
+to refute it.
+
 ## Elsewhere
 
 - [dev.to/mikedev115](https://dev.to/mikedev115) — notes from building the harness
